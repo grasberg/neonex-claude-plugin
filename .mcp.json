@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neonex": {
+      "type": "http",
+      "url": "https://api.mcp.neonex.se/mcp"
+    }
+  }
+}

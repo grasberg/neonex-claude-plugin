@@ -1,0 +1,13 @@
+{
+  "name": "neonex",
+  "version": "1.0.0",
+  "description": "Publish websites, connect domains and manage databases on your Neonex hosting account from Claude.",
+  "author": {
+    "name": "NEONEX AB",
+    "url": "https://neonex.se/"
+  },
+  "homepage": "https://mcp.neonex.se/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://mcp.neonex.se/privacy",
+  "keywords": ["website", "publishing", "hosting", "domains", "database"]
+}

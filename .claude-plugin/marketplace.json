@@ -1,0 +1,15 @@
+{
+  "name": "neonex",
+  "description": "Plugins for Neonex hosting.",
+  "owner": {
+    "name": "NEONEX AB",
+    "url": "https://neonex.se/"
+  },
+  "plugins": [
+    {
+      "name": "neonex",
+      "source": "./",
+      "description": "Publish websites, connect domains and manage databases on your Neonex hosting account from Claude."
+    }
+  ]
+}
