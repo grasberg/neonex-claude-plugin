@@ -21,6 +21,12 @@ You need a Neonex account. Create one at <https://mcp.neonex.se/>.
    claude plugin install neonex@neonex
    ```
 
+   Or add this repository as the marketplace instead of the URL:
+
+   ```sh
+   claude plugin marketplace add grasberg/neonex-claude-plugin
+   ```
+
 2. Connect the `neonex` server and sign in with your Neonex account. In Claude Code, run `/mcp`, choose `neonex` and follow the browser sign-in.
 3. On the consent page, review the permissions and set the spending limits for this connection.
 
